@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакты</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__row">
+      <a class="brand" href="index.html">
+        <div class="brand__text">
+          <span class="brand__tag">контакты</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+                    <a class="btn btn--secondary" href="index.html"> Главная</a>
+                    <a class="btn btn--secondary" href="blogs.html"> блог</a>
+                    <a class="btn btn--secondary" href="mods.html"> моды</a>
+                    <a class="btn btn--secondary" href="conctacn.html"> Контакты</a>
+      </nav>
+
+     
+    </div>
+  </header>
+
+<main class="main">
+  <section class="container section">
+    <h1>Контакты и форма</h1>
+    <p class="muted">
+      
+    </p>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Связаться</h2>
+        <form id="contactForm" class="form">
+          <label>
+            Имя
+            <input name="name" type="text" placeholder="Например: Антон" required>
+          </label>
+
+     
+
+          <label>
+            Сообщение
+            <textarea name="message" rows="4" placeholder="Напишите сообщение..." required></textarea>
+          </label>
+
+          <button class="btn" type="submit">отправить сообщения</button>
+        </form>
+        </div>
+          <p class="muted"></p>
+            </p>
+        </div>
+
+        <div class="card">
+        <h2></h2>
+        <div id="msgs" class="msgs muted"></div>
+        </div>
+    </div>
+</section>
+</main>
+    
+
+    <script src="script.js"></script>
+  </body>
+</html>
